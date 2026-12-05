@@ -1,0 +1,16 @@
+Student_ID,Name,Age,Gender,Department,Marks,Attendance,Study_Hours,Backlogs,Grade,Result
+S01,Rahul,20,Male,CSE,85,92,5,0,A,Pass
+S02,Priya,21,Female,Mechanical,72,80,3,1,B,Pass
+S03,Amit,20,Male,Electrical,90,95,6,0,A+,Pass
+S04,Neha,22,Female,Civil,65,70,2,2,C,Pass
+S05,Rohit,21,Male,CSE,78,85,4,0,B,Pass
+S06,Anjali,20,Female,Mechanical,88,90,5,0,A,Pass
+S07,Karan,22,Male,Electrical,76,82,3,1,B,Pass
+S08,Sneha,21,Female,Civil,92,98,7,0,A+,Pass
+S09,Arjun,20,Male,CSE,95,96,8,0,A+,Pass
+S10,Pooja,22,Female,Mechanical,69,75,2,2,C,Pass
+S11,Vikram,21,Male,Electrical,84,88,5,0,A,Pass
+S12,Simran,20,Female,Civil,73,78,3,1,B,Pass
+S13,Aditya,22,Male,CSE,89,93,6,0,A,Pass
+S14,Riya,21,Female,Mechanical,81,86,4,0,B,Pass
+S15,Aman,20,Male,Electrical,67,72,2,2,C,Pass
